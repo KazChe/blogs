@@ -2,7 +2,7 @@
 title: "I Counted the Braces"
 datePublished: 2026-12-03T12:00:00.000Z
 slug: i-counted-the-braces
-cover: https://dhbtuus86mod.cloudfront.net/REPLACE-i-counted-the-braces-cover.png
+cover: https://dhbtuus86mod.cloudfront.net/i-counted-the-braces-cover.png
 seoTitle: "14 of 40, and it was not the token cap"
 seoDescription: "Jev got 32 of 40. Laya, run cold through the same client on the same questions, got 14. I blamed its token limit, then measured it: the model had read the questions almost whole and still could not tell an injected request from a real one. Its own fix for that did not help either."
 tags: untested-classifiers, laya, jev, typesafe, agent-control, evaluation
